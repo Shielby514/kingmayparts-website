@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://kingmayparts.com/sitemap.xml
+Sitemap: https://kingmayparts.com/sitemap-core.xml
