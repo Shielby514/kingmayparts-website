@@ -40,3 +40,7 @@ nav{align-items:center}nav>.catalogue-menu{position:relative;background:transpar
 .blog-crumbs .breadcrumbs a:hover{text-decoration:underline}
 .article-byline{width:min(800px,calc(100% - 72px));margin:20px auto 0;font-size:13px;color:#52616a}
 @media(max-width:750px){.article-byline{width:calc(100% - 36px)}}
+/* [2026-12-23] contact: unified personal WeChat QR (same asset as GUC/KINP) */
+.contact-wechat{margin:20px 0;padding:14px;background:#fff;border:1px solid #dce3d8;border-radius:4px;text-align:center}
+.contact-wechat img{width:160px;height:160px;object-fit:contain;display:block;margin:0 auto}
+.contact-wechat p{font-size:12px;margin:10px 0 0;color:#52616a}
