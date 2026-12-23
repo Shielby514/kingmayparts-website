@@ -32,3 +32,11 @@ nav{align-items:center}nav>.catalogue-menu{position:relative;background:transpar
 
 /* Six primary inner pages share geometry, with individually reviewed imagery. */
 .section-banner{height:320px;min-height:320px;padding:32px 0;display:flex;align-items:center;overflow:hidden;background-color:#102c26;background-image:linear-gradient(90deg,rgba(7,25,20,.97),rgba(7,25,20,.82) 48%,rgba(7,25,20,.3)),var(--section-image);background-position:center;background-size:cover;background-repeat:no-repeat}.section-banner>.wrap{margin:auto}.section-banner h1{font-size:clamp(32px,3.2vw,46px);max-width:900px;line-height:1.13}.section-banner p{max-width:800px;font-size:16px;line-height:1.6;margin:14px 0 0}.section-banner .eyebrow{margin-bottom:14px}.banner-oe{--section-image:url('/assets/catalogue/273013c000.jpg');background-position:center,85% 46%;background-size:cover,auto 150%}.banner-systems{--section-image:url('/assets/company/parts-storage.webp')}.banner-journal{--section-image:url('/assets/catalogue/97701d3200.jpg');background-position:center,85% 50%;background-size:cover,auto 150%}.banner-services{--section-image:url('/assets/company/factory-container-loading-05.jpg')}.banner-company{--section-image:url('/assets/company/kingmay-office.webp');background-position:center,center 35%}.banner-contact{--section-image:url('/assets/company/client-group-photo-01.jpg');background-position:center,center 27%}@media(max-width:700px){.section-banner{height:340px;min-height:340px;padding:28px 0;background-position:center,65% center}.section-banner h1{font-size:30px;line-height:1.15}.section-banner p{font-size:14px;line-height:1.55}.section-banner .eyebrow{font-size:10px;margin-bottom:12px}}
+
+/* [2026-12-23] blog detail: visible page path + E-E-A-T byline */
+.blog-crumbs{padding:16px 0 0;font-size:12px}
+.blog-crumbs .breadcrumbs{margin:0 0 16px;color:#64746f}
+.blog-crumbs .breadcrumbs a{text-decoration:none}
+.blog-crumbs .breadcrumbs a:hover{text-decoration:underline}
+.article-byline{width:min(800px,calc(100% - 72px));margin:20px auto 0;font-size:13px;color:#52616a}
+@media(max-width:750px){.article-byline{width:calc(100% - 36px)}}
